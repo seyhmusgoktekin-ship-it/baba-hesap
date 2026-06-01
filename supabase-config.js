@@ -1,0 +1,2 @@
+var SUPABASE_URL = 'https://fnmlapyvbdjtiirzzikj.supabase.co';
+var SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZubWxhcHl2YmRqdGlpcnp6aWtqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODAyOTg1NTEsImV4cCI6MjA5NTg3NDU1MX0.vnam21pzba-RbvoGP-ymE3yOyHL7fGtrGqYtlu2CVZg';
